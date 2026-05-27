@@ -86,7 +86,7 @@ git clone https://github.com/your-username/password-generator.git
 
 ## 👨‍💻 Author
 
-**Navnath Dhekale**
+**Sarthak Kuldip Ghomal**
 © 2025 All rights reserved.
 
 ---
